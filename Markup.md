@@ -12,7 +12,9 @@ DragonCreole is a text format that is converted to HTML, using special formattin
   * ```^^Super-Script Text^^```
 * <sub>Sub-Script Text</sub> is created by surrounding text with double commas:
   * ```,,Sub-Script Text,,```
-* <p><u><b><sup>some</sup></b><i><sub>mixed</sub></i><b><i>text</i></b></u></p>
+* <del>Strike-Through Text</del> is created by surrounding text with double hyphens:
+  * ```--Strike-Through Text--```
+* <p><u><b><sup>some</sup></b><i><sub>mixed</sub></i><del>up</del><b><i>text</i></b></u></p>
   * ```__**^^some^^**//,,mixed,,//**//text//**__```
 
 ### Paragraphs
@@ -215,7 +217,7 @@ So, input such as this:
 __underlined text__
 ^^super-script text^^
 ,,sub-script text,,
-__**^^some^^**//,,mixed,,//**//text//**__
+__**^^some^^**//,,mixed,,//--up--**//text//**__
 }}}
 ```
 
@@ -226,7 +228,7 @@ Simply becomes this:
 __underlined text__
 ^^super-script text^^
 ,,sub-script text,,
-__**^^some^^**//,,mixed,,//**//text//**__
+__**^^some^^**//,,mixed,,//--up--**//text//**__
 ```
 
 ### Headings
