@@ -107,6 +107,90 @@ And you get this (not really, github's CSS screws with it):
 </ol>
 <li>Item 3</li></ul>
 
+### Definition Lists
+In addition to ordered and unordered lists, WikiCreole also supports definitions lists.
+
+This markup is used for definition lists:
+```
+; Term 1
+: Definition 1 goes here
+; Term 2
+: Definition 2 goes here
+```
+
+Which becomes the following:
+<dl>
+<dt>Term 1</dt>
+<dd>Definition 1 goes here</dd>
+<dt>Term 2</dt>
+<dd>Definition 2 goes here</dd>
+</dl>
+
+### Tables
+Like Creole, WikiCreole supports tables via the pipe character.  So, text like this:
+```
+|=1|=a
+|2|b
+|3|c
+```
+Becomes this:<table>
+  <tr>
+    <th>1</th>
+    <th>a</th>
+  </tr>
+  <tr>
+    <td>2</td>
+    <td>b</td>
+  </tr>
+  <tr>
+    <td>3</td>
+    <td>c</td>
+  </tr>
+</table>
+
+Unlike Creole however, you can make table cells span across multiple columns by placing one or more + signs at the front of the cell, like so:
+```
+|=|=the|=table|=header
+|a|single|table|row
+|b|single|table|row
+|c|+double-wide|row
+|d|++triple-wide row
+|+++quadruple-wide row
+```
+
+Which in turn becomes:
+<table>
+  <tr>
+    <th></th>
+    <th>the</th>
+    <th>table</th>
+    <th>header</th>
+  </tr>
+  <tr>
+    <td>a</td>
+    <td>single</td>
+    <td>table</td>
+    <td>row</td>
+  </tr>
+  <tr>
+    <td>b</td>
+    <td>single</td>
+    <td>table</td>
+    <td>row</td>
+  </tr>
+  <tr>
+    <td>c</td>
+    <td colspan='2'>double-wide</td>
+    <td>row</td>
+  </tr>
+  <tr>
+    <td>d</td>
+    <td colspan='3'>triple-wide row</td>
+  </tr>
+  <tr>
+    <td colspan='4'>quadruple-wide row</td>
+  </tr>
+</table>
 
 ### Headings
 Headings are created by placing one or more equal signs at the beginning of a line.  Up to six heading levels are supported.
