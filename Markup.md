@@ -2,20 +2,15 @@ DragonCreole is a text format that is converted to HTML, using special formattin
 
 ### Basic Formatting
 
-* **Bold Text** is created by surrounding text in double-asterisks:
-  * ```**Bold Text**```
-* *Italic Text* is created by surrounding text in double forward-slashes:
-  * ```//Italic Text//```
-* <u>Underlined Text</u> is created by surrounding text in double underscores:
-  * ```__Underlined Text__```
-* <sup>Super-Script Text</sup> is created by surrounding text with double chevrons:
-  * ```^^Super-Script Text^^```
-* <sub>Sub-Script Text</sub> is created by surrounding text with double commas:
-  * ```,,Sub-Script Text,,```
-* <del>Strike-Through Text</del> is created by surrounding text with double hyphens:
-  * ```--Strike-Through Text--```
-* <p><u><b><sup>some</sup></b><i><sub>mixed</sub></i><del>up</del><b><i>text</i></b></u></p>
-  * ```__**^^some^^**//,,mixed,,//**//text//**__```
+|Example|Description
+|---:|:---
+|```**Bold Text**```|**Bold Text** is created by surrounding text in double-asterisks
+|```//Italic Text//```|* *Italic Text* is created by surrounding text in double forward-slashes
+|```__Underlined Text__```|<u>Underlined Text</u> is created by surrounding text in double underscores
+|```^^Super-Script Text^^```|* <sup>Super-Script Text</sup> is created by surrounding text with double chevrons:
+|```,,Sub-Script Text,,```|* <sub>Sub-Script Text</sub> is created by surrounding text with double commas:
+|```--Strike-Through Text--```|<del>Strike-Through Text</del> is created by surrounding text with double hyphens
+
 
 ### Paragraphs
 Paragraphs are automatically created by putting in ordinary line breaks.  However, by placing special markers at the front of a paragraph, you can change how it is rendered.
@@ -217,7 +212,7 @@ So, input such as this:
 __underlined text__
 ^^super-script text^^
 ,,sub-script text,,
-__**^^some^^**//,,mixed,,//--up--**//text//**__
+__**,,some,,** //--mixed--// ^^**up**^^ //text//__
 }}}
 ```
 
@@ -228,7 +223,7 @@ Simply becomes this:
 __underlined text__
 ^^super-script text^^
 ,,sub-script text,,
-__**^^some^^**//,,mixed,,//--up--**//text//**__
+__**,,some,,** //--mixed--// ^^**up**^^ //text//__
 ```
 
 ### Headings
