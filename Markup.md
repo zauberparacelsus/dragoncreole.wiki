@@ -15,6 +15,18 @@ DragonCreole is a text format that is converted to HTML, using special formattin
 * <p><u><b><sup>some</sup></b><i><sub>mixed</sub></i><b><i>text</i></b></u></p>
   * ```__**^^some^^**//,,mixed,,//**//text//**__```
 
+### Paragraphs
+Paragraphs are automatically created by putting in ordinary line breaks.  However, by placing special markers at the front of a paragraph, you can change how it is rendered.
+
+|Marking|Effect
+|---:|:---
+|```><```|Aligns the paragraph to the left (default)
+|```>_```|Aligns the paragraph to the center
+|```>>```|Aligns the paragraph to the right
+|```>=```|Gives the paragraph justified alignment
+
+Alternatively, the > mark in the front can be replaced by a : mark.  Doing so will indent the paragraph.  Using more than one : mark will increase the amount of indentation.
+
 ### Links
 Links are created by surrounding the link URL in doubled square-brackets:
 
