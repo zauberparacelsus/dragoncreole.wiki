@@ -46,7 +46,7 @@ Images can also be given parameters:
 ```
 
 ### Lists
-WikiCreole supports unordered bullet lists, along with three types of ordered lists: numbered, alphabetical, and roman numerals.
+DragonCreole supports unordered bullet lists, along with three types of ordered lists: numbered, alphabetical, and roman numerals.
 
 Starting a line with an asterisk and then a period will create an unordered bullet list.  Adding more asterisks will allow you to indent the list and create sub-lists:
 
