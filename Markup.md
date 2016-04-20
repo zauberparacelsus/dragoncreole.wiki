@@ -15,6 +15,99 @@ DragonCreole is a text format that is converted to HTML, using special formattin
 * <p><u><b><sup>some</sup></b><i><sub>mixed</sub></i><b><i>text</i></b></u></p>
   * ```__**^^some^^**//,,mixed,,//**//text//**__```
 
+### Links
+Links are created by surrounding the link URL in doubled square-brackets:
+
+```A link to [[https://github.com]]```
+
+Alternate text can be displayed in place of the URL by placing a pipe character at the end of the URL, and then entering the label text after that:
+
+```A link to [[https://github.com|Github]]```
+
+### Images
+Images are created by surrounding the image filename with double curly-brackets:
+
+```{{StarryNight.jpeg}}```
+
+Images can also be given parameters:
+
+```
+{{StarryNight.jpeg|Starry Night;w=150;h=125;c=boxedImage}}
+{{Image_Name.ext|Alternate Text;w=width;h=height;c=css_class}}
+```
+
+### Lists
+WikiCreole supports unordered bullet lists, along with three types of ordered lists: numbered, alphabetical, and roman numerals.
+
+Starting a line with an asterisk and then a period will create an unordered bullet list.  Adding more asterisks will allow you to indent the list and create sub-lists:
+
+This:
+```
+* A bullet list
+* Item 2
+** Sub-Item 1
+*** Sub-Sub-Item 1
+* Item 3
+```
+
+Becomes this:
+<ul>
+<li>A bullet list</li>
+<li>Item 2
+<ul>
+<li>Sub-Item 1
+<ul>
+<li>Sub-Sub-Item 1</li>
+</ul>
+</ul>
+<li>Item 3</li></ul>
+
+
+For ordered lists, you use different characters instead of the asterisk.  For numbered lists, you use the # sign.  For alphabetical lists, you use the @ character.  For roman numeral lists, you use the ! character.  You can even mix and match different list types within the same list.
+
+So, take this little mess of sub-lists:
+```
+* A bullet list with mixed sub-lists
+* Item 2
+## Sub-Item 1
+*** Sub-Sub-Item 1
+*** Sub-Sub-Item 2
+## Sub-Item 2
+@@@ Sub-Sub-Item 3
+@@@ Sub-Sub-Item 4
+## Sub-Item 3
+!!! Sub-Sub-Item 5
+!!! Sub-Sub-Item 6
+* Item 3
+```
+
+And you get this (not really, github's CSS screws with it):
+<ul>
+<li>A bullet list with mixed sub-lists</li>
+<li>Item 2
+<ol>
+<li>Sub-Item 1
+<ul>
+<li>Sub-Sub-Item 1</li>
+<li>Sub-Sub-Item 2</li>
+
+</ul>
+<li>Sub-Item 2
+<ol type='A'>
+<li>Sub-Sub-Item 3</li>
+<li>Sub-Sub-Item 4</li>
+
+</ol>
+<li>Sub-Item 3
+<ol type='I'>
+<li>Sub-Sub-Item 5</li>
+<li>Sub-Sub-Item 6</li>
+
+</ol>
+</ol>
+<li>Item 3</li></ul>
+
+
 ### Headings
 Headings are created by placing one or more equal signs at the beginning of a line.  Up to six heading levels are supported.
 
