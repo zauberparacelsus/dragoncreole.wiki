@@ -192,6 +192,31 @@ Which in turn becomes:
   </tr>
 </table>
 
+### Preformatted Text
+Like Creole, DragonCreole supports preformatting text, which is unaffected by the parser and returned verbatim.
+
+So, input such as this:
+```
+{{{
+**bold text**
+//italic text//
+__underlined text__
+^^super-script text^^
+,,sub-script text,,
+__**^^some^^**//,,mixed,,//**//text//**__
+}}}
+```
+
+Simply becomes this:
+```
+**bold text**
+//italic text//
+__underlined text__
+^^super-script text^^
+,,sub-script text,,
+__**^^some^^**//,,mixed,,//**//text//**__
+```
+
 ### Headings
 Headings are created by placing one or more equal signs at the beginning of a line.  Up to six heading levels are supported.
 
